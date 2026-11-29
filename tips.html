@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GreenLeaf - Gardening Tips</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header id="main-header">
+    <h1>GreenLeaf Gardening &amp; Plant Care Guide</h1>
+    <p>Essential Gardening Tips &amp; Daily Care Checklist</p>
+  </header>
+
+  <nav class="nav-bar">
+    <a href="index.html">Home</a>
+    <a href="categories.html">Plant Categories</a>
+    <a href="watering.html">Watering Schedule</a>
+    <a href="tips.html" class="active">Care Tips</a>
+    <a href="xml-contact.html">XML &amp; Contact</a>
+  </nav>
+
+  <main class="container my-4">
+    <section class="box">
+      <h2>Essential Gardening Tips</h2>
+      <ul>
+        <li><strong>Yellow Leaves:</strong> Usually caused by overwatering or poor drainage.</li>
+        <li><strong>Brown Leaf Tips:</strong> Caused by dry indoor air or underwatering.</li>
+        <li><strong>Soil Mix:</strong> Use 50% garden soil, 30% compost, and 20% sand.</li>
+        <li><strong>Pest Control:</strong> Spray diluted neem oil once a month.</li>
+      </ul>
+
+      <h4 class="mt-4">Daily Gardening Task List (DOM Manipulation)</h4>
+      <div class="input-group mb-2" style="max-width: 450px;">
+        <input type="text" id="taskInput" class="form-control" placeholder="Enter a plant care task...">
+        <button class="btn btn-success" onclick="addTask()">Add Task</button>
+      </div>
+      <ul id="taskList" class="list-group mb-4" style="max-width: 450px;">
+        <li class="list-group-item">Mist indoor ferns</li>
+        <li class="list-group-item">Check outdoor hibiscus soil</li>
+      </ul>
+
+      <h4>Fetch API JSON Demo (Seasonal Tips)</h4>
+      <button class="btn btn-outline-success btn-sm" onclick="loadJsonTips()">Load JSON Tips</button>
+      <div id="jsonTipsBox" class="mt-2"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>GreenLeaf Gardening Guide &copy; 2026 | B.Tech 1st Year Web Development Project</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
